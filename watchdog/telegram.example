@@ -1,0 +1,26 @@
+# Copy this file to ".telegram" (leading dot) in the same folder, fill it in,
+# then: chmod 600 .telegram
+#
+# bot_token — from @BotFather on Telegram: /newbot, follow the prompts, copy the
+#             token it gives you. Looks like 1234567890:AAF...
+#
+# chat_id   — where alerts go.
+#             Direct chat: your own numeric user ID (positive).
+#             Group/supergroup: the group's ID (negative, usually -100...).
+#             To find it, message the bot, then run:
+#                 /usr/local/bin/python3 ~/vault/Sync/Watchdog/watchdog.py --chatid
+#             In a GROUP, a plain message won't reach the bot — send
+#             "@yourbot hi" or "/start@yourbot" inside the chat you want.
+#
+# thread_id — OPTIONAL. Only for forum-style groups that have Topics enabled;
+#             it picks which topic the messages land in. Leave blank for a
+#             direct chat, or for a group without topics.
+#             --chatid prints it alongside chat_id when it can see one.
+#
+# Note: this file holds a live credential and lives inside the vault only because
+# the sandbox can't reach anywhere else. If the vault ever goes into git, iCloud
+# or Obsidian Sync, this file and Sync/Canvas/.token both need excluding.
+
+bot_token=
+chat_id=
+thread_id=

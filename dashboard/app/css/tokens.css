@@ -1,0 +1,165 @@
+/* Design tokens — the only place a colour or size value is written (proposal 2026-11-16-dashboard-v2, §4.5, §4.7).
+   Change the look by editing the values here. test_token_contrast checks every text colour against
+   --surface and --bg, and --accent-contrast against --accent, in both themes (at least 4.5:1). */
+
+:root {
+  /* light theme (§4.7) */
+  --bg: #F7F6F3;
+  --surface: #FFFFFF;
+  --surface-2: #F0EEE9;
+  --border: #E2DFD8;
+  --text: #1F2328;
+  --text-muted: #59616C;
+  --accent: #A85D00;
+  --accent-contrast: #FFFFFF;
+  --ok: #1E7A46;
+  --warn: #8A5A00;
+  --alert: #B42318;
+  --info: #1D5FA8;
+  /* calendar categories (proposal 2026-12-12-dashboard-calendar): dots and bars, at least 3:1 */
+  --cat-class: #1D5FA8;
+  --cat-exam: #B42318;
+  --cat-deadline: #DC5A00;
+  --cat-event: #A88000;
+  --cat-holiday: #1E7A46;
+  --cat-admin: #6B7280;
+  --cat-manual: #7C3AED;
+
+  /* type: system stack, five sizes, two weights */
+  --font: -apple-system, "Segoe UI", Roboto, sans-serif;
+  --fs-1: 12px;
+  --fs-2: 14px;
+  --fs-3: 16px;
+  --fs-4: 20px;
+  --fs-5: 28px;
+  --fw-regular: 400;
+  --fw-bold: 600;
+  --lh-text: 1.5;
+  --lh-heading: 1.2;
+
+  /* spacing: six steps */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 40px;
+
+  /* radii, border, the one shadow, motion */
+  --radius-control: 8px;
+  --radius-card: 12px;
+  --border-width: 1px;
+  --focus-width: 2px;
+  --shadow: 0 8px 24px rgba(20, 22, 26, 0.18);
+  --motion: 120ms ease-out;
+  /* motion (proposal 2026-12-12-dashboard-motion): short, no bounce; all off under reduced motion */
+  --motion-enter: 180ms cubic-bezier(0.2, 0, 0, 1);
+  --motion-exit: 120ms cubic-bezier(0.4, 0, 1, 1);
+  --motion-spin: 900ms linear;
+  --lift: 6px;
+  --press-scale: 0.97;
+
+  /* layout */
+  --rail-width: 72px;
+  --bar-height: 64px;
+  --content-max: 1100px;
+  --card-min: 200px;
+  --card-mobile: 240px;
+  --time-col: 72px;
+  --icon: 22px;
+  --icon-sm: 16px;
+  --day-min: 128px;
+  --slot: 6px;
+  --legacy-height: 80vh;
+  --dialog-max: 520px;
+  --input-max: 600px;
+  --checkbox: 16px;
+  --icon-stroke: 1.8px;
+  --tracking: 0.04em;
+  --tracking-wide: 0.06em;
+  --full-height: 100vh;
+  --full-width: 100vw;
+  /* study page (study-engine-v3 §4.5) */
+  --matrix-cell-min: 64px;
+  --matrix-cell-max: 96px;
+  --answer-min: 120px;
+  --meter-width: 64px;
+  --meter-height: 8px;
+  /* month calendar (proposal 2026-12-12-dashboard-calendar) */
+  --dot: 8px;
+  --cal-bar: 3px;
+  --cal-cell-min: 88px;
+  --cat-faint: 0.45;
+
+  color-scheme: light;
+}
+
+/* status tints: the colour at 12% over --surface (§4.7) */
+:root {
+  --ok-tint: color-mix(in srgb, var(--ok) 12%, var(--surface));
+  --warn-tint: color-mix(in srgb, var(--warn) 12%, var(--surface));
+  --alert-tint: color-mix(in srgb, var(--alert) 12%, var(--surface));
+  --info-tint: color-mix(in srgb, var(--info) 12%, var(--surface));
+  --accent-tint: color-mix(in srgb, var(--accent) 12%, var(--surface));
+}
+
+/* dark theme: chosen by the switch, or by the system when the switch is on "system" */
+:root[data-theme="dark"] {
+  --bg: #15171A;
+  --surface: #1E2126;
+  --surface-2: #262A30;
+  --border: #30353C;
+  --text: #E6E8EB;
+  --text-muted: #9AA3AF;
+  --accent: #F0A93B;
+  --accent-contrast: #15171A;
+  --ok: #4CC38A;
+  --warn: #E2B340;
+  --alert: #F97066;
+  --info: #6CA8F0;
+  --cat-class: #6CA8F0;
+  --cat-exam: #F97066;
+  --cat-deadline: #FB923C;
+  --cat-event: #FACC15;
+  --cat-holiday: #4CC38A;
+  --cat-admin: #9CA3AF;
+  --cat-manual: #A78BFA;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #15171A;
+    --surface: #1E2126;
+    --surface-2: #262A30;
+    --border: #30353C;
+    --text: #E6E8EB;
+    --text-muted: #9AA3AF;
+    --accent: #F0A93B;
+    --accent-contrast: #15171A;
+    --ok: #4CC38A;
+    --warn: #E2B340;
+    --alert: #F97066;
+    --info: #6CA8F0;
+    --cat-class: #6CA8F0;
+    --cat-exam: #F97066;
+    --cat-deadline: #FB923C;
+    --cat-event: #FACC15;
+    --cat-holiday: #4CC38A;
+    --cat-admin: #9CA3AF;
+    --cat-manual: #A78BFA;
+    --shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    color-scheme: dark;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion: 0ms linear;
+    --motion-enter: 0ms linear;
+    --motion-exit: 0ms linear;
+    --lift: 0px;
+    --press-scale: 1;
+  }
+}

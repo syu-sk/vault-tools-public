@@ -1,0 +1,71 @@
+{
+ "generated_at": "2026-11-14T07:00:00+08:00",
+ "playbook_hash": "synthetic",
+ "counts": {
+  "opportunities": 2,
+  "watchlist": 1,
+  "needs_review": 0,
+  "hidden": 1,
+  "archived": 0
+ },
+ "items": [
+  {
+   "id": "79853c67423b6ab7",
+   "kind": "internship",
+   "role": "Summer Internship (Financial Planning)",
+   "company": "Example Organisation",
+   "link": "https://example.org/job/1",
+   "dest": "opportunities",
+   "verdict": "eligible",
+   "score": 72,
+   "components": [],
+   "facts": {
+    "deadline": "2026-12-22"
+   },
+   "listing": {
+    "status": "listed"
+   },
+   "user_status": "new",
+   "first_seen": "2026-11-10",
+   "last_seen": "2026-11-14"
+  },
+  {
+   "id": "28a9164402758ed7",
+   "kind": "internship",
+   "role": "Finance Intern",
+   "company": "Example Co",
+   "link": "https://example.org/job/2",
+   "dest": "opportunities",
+   "verdict": "unclear",
+   "score": 100,
+   "components": [],
+   "facts": {
+    "deadline": "unknown"
+   },
+   "listing": {
+    "status": "unknown"
+   },
+   "user_status": "new",
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-11-14"
+  },
+  {
+   "id": "34926ae43a4afc40",
+   "kind": "event",
+   "role": "Hidden posting",
+   "company": "X",
+   "link": "",
+   "dest": "hidden",
+   "verdict": "blocked",
+   "score": 0,
+   "components": [],
+   "facts": {
+    "deadline": "2026-11-30"
+   },
+   "listing": {},
+   "user_status": "new",
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-11-14"
+  }
+ ]
+}

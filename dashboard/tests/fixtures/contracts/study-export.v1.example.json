@@ -1,0 +1,315 @@
+{
+  "contract": "study-export",
+  "schema_version": 1,
+  "generated_at": "2026-10-01T09:00:00+08:00",
+  "generator": "Study/_engine/study.py export",
+  "as_of": "2026-10-01",
+  "fsrs": {
+    "decay": -0.1542,
+    "factor": 0.9803464944134797,
+    "desired_retention": 0.9
+  },
+  "config": {
+    "mature_stability_days": 21,
+    "weakest_min_evidence": 3,
+    "strong_max_weakness": 0.3,
+    "weak_min_weakness": 0.45,
+    "leech_min_lapses": 3
+  },
+  "modules": [
+    {
+      "module": "BA1001",
+      "semester": "Y1S1",
+      "decks": [
+        {
+          "deck": "LAB01",
+          "title": "Test Lab",
+          "path": "Study/Y1S1/BA1001/Cards/LAB01 - Test Lab.md"
+        }
+      ],
+      "topics": [
+        {
+          "slug": "gamma-topic",
+          "name": "Gamma topic",
+          "weakness": 0.2738,
+          "n": 4,
+          "last_evidence": "2026-09-30",
+          "live_cards": 1,
+          "bucket": "strong"
+        },
+        {
+          "slug": "delta-topic",
+          "name": "Delta topic",
+          "weakness": 0.5559,
+          "n": 3,
+          "last_evidence": "2026-09-30",
+          "live_cards": 1,
+          "bucket": "weak"
+        }
+      ]
+    },
+    {
+      "module": "MA1001",
+      "semester": "Y1S1",
+      "decks": [
+        {
+          "deck": "C01",
+          "title": "Test Chapter",
+          "path": "Study/Y1S1/MA1001/Cards/C01 - Test Chapter.md"
+        }
+      ],
+      "topics": [
+        {
+          "slug": "alpha-topic",
+          "name": "Alpha topic",
+          "weakness": 0.4154,
+          "n": 7,
+          "last_evidence": "2026-09-30",
+          "live_cards": 2,
+          "bucket": "steady"
+        },
+        {
+          "slug": "beta-topic",
+          "name": "Beta topic",
+          "weakness": 0.3568,
+          "n": 1,
+          "last_evidence": "2026-09-30",
+          "live_cards": 2,
+          "bucket": "insufficient"
+        },
+        {
+          "slug": "empty-topic",
+          "name": "Empty topic",
+          "weakness": 0.4,
+          "n": 0,
+          "last_evidence": null,
+          "live_cards": 0,
+          "bucket": "insufficient"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "ba1001-lab01-001",
+      "module": "BA1001",
+      "deck": "LAB01",
+      "topic": "gamma-topic",
+      "status": "live",
+      "kind": "flip",
+      "q": "What does `hist(ST$Amount)` plot?",
+      "a": "A **bold** histogram of the amounts.",
+      "src": "1.1 Test",
+      "state": "review",
+      "reps": 4,
+      "lapses": 0,
+      "due": "2026-10-16",
+      "stability": 16.4086,
+      "difficulty": 2.0975,
+      "last_review": "2026-09-30T20:00:00+08:00"
+    },
+    {
+      "id": "ba1001-lab01-002",
+      "module": "BA1001",
+      "deck": "LAB01",
+      "topic": "delta-topic",
+      "status": "live",
+      "kind": "flip",
+      "q": "What does `mean()` return?",
+      "a": "The arithmetic mean.",
+      "src": "1.1 Test",
+      "state": "review",
+      "reps": 3,
+      "lapses": 2,
+      "due": "2026-10-01",
+      "stability": 0.055,
+      "difficulty": 9.5929,
+      "last_review": "2026-09-30T20:00:00+08:00"
+    },
+    {
+      "id": "ma1001-c01-001",
+      "module": "MA1001",
+      "deck": "C01",
+      "topic": "alpha-topic",
+      "status": "live",
+      "kind": "flip",
+      "q": "What is the condition for vectors $\\mathbf{u}$ and $\\mathbf{v}$ to be orthogonal?",
+      "a": "$\\mathbf{u}\\cdot\\mathbf{v}=0$.",
+      "src": "1.1 Test",
+      "state": "review",
+      "reps": 3,
+      "lapses": 0,
+      "due": "2026-10-19",
+      "stability": 19.3249,
+      "difficulty": 1.0,
+      "last_review": "2026-09-30T20:00:00+08:00"
+    },
+    {
+      "id": "ma1001-c01-002",
+      "module": "MA1001",
+      "deck": "C01",
+      "topic": "alpha-topic",
+      "status": "live",
+      "kind": "flip",
+      "q": "What is the transpose of a matrix $A$ written as?",
+      "a": "$$A^T$$",
+      "src": "1.1 Test",
+      "state": "review",
+      "reps": 4,
+      "lapses": 3,
+      "due": "2026-10-01",
+      "stability": 0.0978,
+      "difficulty": 9.6989,
+      "last_review": "2026-09-30T20:00:00+08:00"
+    },
+    {
+      "id": "ma1001-c01-003",
+      "module": "MA1001",
+      "deck": "C01",
+      "topic": "beta-topic",
+      "status": "live",
+      "kind": "flip",
+      "q": "How much does the textbook cost in dollars?",
+      "a": "It costs \\$596.",
+      "src": "1.1 Test",
+      "state": "review",
+      "reps": 1,
+      "lapses": 0,
+      "due": "2026-10-02",
+      "stability": 2.3065,
+      "difficulty": 2.1181,
+      "last_review": "2026-09-30T20:00:00+08:00"
+    },
+    {
+      "id": "ma1001-c01-004",
+      "module": "MA1001",
+      "deck": "C01",
+      "topic": "beta-topic",
+      "status": "live",
+      "kind": "flip",
+      "q": "What is a pivot?",
+      "a": "The first nonzero entry in a row of an echelon form.",
+      "src": "1.1 Test",
+      "state": "new",
+      "reps": 0,
+      "lapses": 0,
+      "due": null,
+      "stability": null,
+      "difficulty": null,
+      "last_review": null
+    },
+    {
+      "id": "ma1001-c01-005",
+      "module": "MA1001",
+      "deck": "C01",
+      "topic": "beta-topic",
+      "status": "suspended",
+      "kind": "flip",
+      "q": "What is a free variable?",
+      "a": "A variable whose column has no pivot.",
+      "src": "1.1 Test",
+      "state": "new",
+      "reps": 0,
+      "lapses": 0,
+      "due": null,
+      "stability": null,
+      "difficulty": null,
+      "last_review": null
+    }
+  ],
+  "review_days": {
+    "BA1001": {
+      "2026-09-27": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "2026-09-28": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "2026-09-29": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "2026-09-30": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "MA1001": {
+      "2026-09-27": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "2026-09-28": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "2026-09-29": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "2026-09-30": [
+        1,
+        0,
+        1,
+        1
+      ]
+    }
+  },
+  "topic_grades": {
+    "BA1001": {
+      "delta-topic": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "gamma-topic": [
+        0,
+        0,
+        4,
+        0
+      ]
+    },
+    "MA1001": {
+      "alpha-topic": [
+        3,
+        0,
+        3,
+        1
+      ],
+      "beta-topic": [
+        0,
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "open_sheets": [
+    {
+      "session": "2026-10-01",
+      "path": "Study/Review/2026-10-01.md",
+      "card_ids": [
+        "ba1001-lab01-001",
+        "ma1001-c01-004"
+      ]
+    }
+  ],
+  "warnings": []
+}

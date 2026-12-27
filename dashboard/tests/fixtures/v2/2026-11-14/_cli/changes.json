@@ -1,0 +1,24 @@
+{
+ "applied": [
+  {
+   "op_id": "2b2e705f355e",
+   "ts": "2026-11-13T19:02:00+08:00",
+   "type": "update",
+   "item_id": "f53df9261223",
+   "actor": "secretary",
+   "summary": "CS1001A Practical Exam: venue set to Hall A, seat 12",
+   "source": "CS1001A module email, 13 Nov"
+  },
+  {
+   "op_id": "106cbd00bd44",
+   "ts": "2026-11-12T08:00:00+08:00",
+   "type": "add_fact",
+   "item_id": "f53df9261223",
+   "actor": "secretary",
+   "summary": "CS1001A Practical Exam: fact added (bring your student card)",
+   "source": "CS1001A module email, 12 Nov"
+  }
+ ],
+ "held": [],
+ "undone": []
+}

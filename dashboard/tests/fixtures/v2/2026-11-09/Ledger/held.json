@@ -1,0 +1,32 @@
+[
+ {
+  "id": "q4ff2a29",
+  "asked": "2026-11-08T21:14:03+08:00",
+  "text": "Treat the IT1001 tutorial on Mon 9 Nov as cancelled? (BA1001 email: No tutorial on the holiday)",
+  "options": [
+   "yes",
+   "no"
+  ],
+  "op": {
+   "type": "set_status"
+  },
+  "reason": "names a different module",
+  "order_template": {
+   "kind": "holiday_cancels_all"
+  }
+ },
+ {
+  "id": "q0b1c2d3",
+  "asked": "2026-11-06T10:00:00+08:00",
+  "text": "An already answered question",
+  "options": [
+   "yes",
+   "no"
+  ],
+  "op": {
+   "type": "update"
+  },
+  "answered": "no",
+  "answered_at": "2026-11-06T11:00:00+08:00"
+ }
+]

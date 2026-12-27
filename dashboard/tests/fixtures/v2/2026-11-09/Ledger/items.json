@@ -1,0 +1,326 @@
+{
+ "head": null,
+ "items": {
+  "fe0ecbf008a8": {
+   "created": "2026-12-04T22:48:20+08:00",
+   "date": "2026-11-28",
+   "end": "15:00",
+   "facts": [
+    {
+     "added": "2026-12-04T22:48:20+08:00",
+     "fact_id": "814743c7adf7",
+     "retracted": null,
+     "source": {
+      "from_kind": null,
+      "from_name": null,
+      "level": 5,
+      "received": null,
+      "ref": "Schedule/Upcoming Events.md",
+      "type": "migration"
+     },
+     "text": "Sample note."
+    }
+   ],
+   "id": "fe0ecbf008a8",
+   "kind": "exam",
+   "module": "IT1001",
+   "moved_to": null,
+   "obligation": "required",
+   "source": {
+    "from_kind": null,
+    "from_name": null,
+    "level": 5,
+    "received": null,
+    "ref": "Schedule/Upcoming Events.md",
+    "type": "migration"
+   },
+   "start": "13:00",
+   "status": "active",
+   "title": "IT1001 Technology Ethics final exam",
+   "unknowns": [],
+   "updated": "2026-12-04T22:48:20+08:00",
+   "venue": "Sample venue"
+  },
+  "6fa86e48e539": {
+   "created": "2026-12-04T22:48:20+08:00",
+   "date": "2026-11-24",
+   "end": "19:00",
+   "facts": [
+    {
+     "added": "2026-12-04T22:48:20+08:00",
+     "fact_id": "7f4699af6376",
+     "retracted": null,
+     "source": {
+      "from_kind": null,
+      "from_name": null,
+      "level": 5,
+      "received": null,
+      "ref": "Schedule/Upcoming Events.md",
+      "type": "migration"
+     },
+     "text": "Sample note."
+    }
+   ],
+   "id": "6fa86e48e539",
+   "kind": "exam",
+   "module": "MA1001",
+   "moved_to": null,
+   "obligation": "required",
+   "source": {
+    "from_kind": null,
+    "from_name": null,
+    "level": 5,
+    "received": null,
+    "ref": "Schedule/Upcoming Events.md",
+    "type": "migration"
+   },
+   "start": "17:00",
+   "status": "active",
+   "title": "MA1001 Linear Algebra final exam",
+   "unknowns": [],
+   "updated": "2026-12-04T22:48:20+08:00",
+   "venue": "Sample venue"
+  },
+  "2e0b04fc90b5": {
+   "created": "2026-12-04T22:48:20+08:00",
+   "date": "2026-11-24",
+   "end": "11:00",
+   "facts": [
+    {
+     "added": "2026-12-04T22:48:20+08:00",
+     "fact_id": "1124d13a1740",
+     "retracted": null,
+     "source": {
+      "from_kind": null,
+      "from_name": null,
+      "level": 5,
+      "received": null,
+      "ref": "Schedule/Upcoming Events.md",
+      "type": "migration"
+     },
+     "text": "Sample note."
+    }
+   ],
+   "id": "2e0b04fc90b5",
+   "kind": "exam",
+   "module": "GENE1001",
+   "moved_to": null,
+   "obligation": "required",
+   "source": {
+    "from_kind": null,
+    "from_name": null,
+    "level": 5,
+    "received": null,
+    "ref": "Schedule/Upcoming Events.md",
+    "type": "migration"
+   },
+   "start": "09:00",
+   "status": "active",
+   "title": "GENE1001 City Planning final exam",
+   "unknowns": [],
+   "updated": "2026-12-04T22:48:20+08:00",
+   "venue": "Hall B"
+  },
+  "0c0092afeec0": {
+   "created": "2026-12-04T22:48:20+08:00",
+   "date": "2026-11-14",
+   "end": "15:30",
+   "facts": [
+    {
+     "added": "2026-12-04T22:48:20+08:00",
+     "fact_id": "80a93e951570",
+     "retracted": null,
+     "source": {
+      "from_kind": null,
+      "from_name": null,
+      "level": 5,
+      "received": null,
+      "ref": "Schedule/Upcoming Events.md",
+      "type": "migration"
+     },
+     "text": "Sample note."
+    }
+   ],
+   "id": "0c0092afeec0",
+   "kind": "exam",
+   "module": "CS1001A",
+   "moved_to": null,
+   "obligation": "required",
+   "source": {
+    "from_kind": null,
+    "from_name": null,
+    "level": 5,
+    "received": null,
+    "ref": "Schedule/Upcoming Events.md",
+    "type": "migration"
+   },
+   "start": "14:00",
+   "status": "active",
+   "title": "CS1001A Practical Exam",
+   "unknowns": [],
+   "updated": "2026-12-04T22:48:20+08:00",
+   "venue": "Hall A, seat 12"
+  },
+  "d71a94957bbd": {
+   "created": "2026-12-04T22:48:20+08:00",
+   "date": "2026-11-25",
+   "end": "11:00",
+   "facts": [
+    {
+     "added": "2026-12-04T22:48:20+08:00",
+     "fact_id": "9502a7483804",
+     "retracted": null,
+     "source": {
+      "from_kind": null,
+      "from_name": null,
+      "level": 5,
+      "received": null,
+      "ref": "Schedule/Upcoming Events.md",
+      "type": "migration"
+     },
+     "text": "Sample note."
+    }
+   ],
+   "id": "d71a94957bbd",
+   "kind": "exam",
+   "module": "CS1001A",
+   "moved_to": null,
+   "obligation": "required",
+   "source": {
+    "from_kind": null,
+    "from_name": null,
+    "level": 5,
+    "received": null,
+    "ref": "Schedule/Upcoming Events.md",
+    "type": "migration"
+   },
+   "start": "09:00",
+   "status": "active",
+   "title": "CS1001A Programming I final exam",
+   "unknowns": [],
+   "updated": "2026-12-04T22:48:20+08:00",
+   "venue": "Sample venue"
+  },
+  "72bbcdc76e50": {
+   "created": "2026-12-04T22:48:20+08:00",
+   "date": "2026-11-26",
+   "end": "11:30",
+   "facts": [
+    {
+     "added": "2026-12-04T22:48:20+08:00",
+     "fact_id": "461d1e2e3488",
+     "retracted": null,
+     "source": {
+      "from_kind": null,
+      "from_name": null,
+      "level": 5,
+      "received": null,
+      "ref": "Schedule/Upcoming Events.md",
+      "type": "migration"
+     },
+     "text": "Sample note."
+    }
+   ],
+   "id": "72bbcdc76e50",
+   "kind": "exam",
+   "module": "BA1001",
+   "moved_to": null,
+   "obligation": "required",
+   "source": {
+    "from_kind": null,
+    "from_name": null,
+    "level": 5,
+    "received": null,
+    "ref": "Schedule/Upcoming Events.md",
+    "type": "migration"
+   },
+   "start": "09:00",
+   "status": "active",
+   "title": "BA1001 Data Analysis I final exam",
+   "unknowns": [],
+   "updated": "2026-12-04T22:48:20+08:00",
+   "venue": "Sample venue"
+  },
+  "baf7cc74e6e1": {
+   "created": "2026-12-04T22:48:20+08:00",
+   "date": "2026-09-30",
+   "end": null,
+   "facts": [
+    {
+     "added": "2026-12-04T22:48:20+08:00",
+     "fact_id": "7b52c22ac424",
+     "retracted": null,
+     "source": {
+      "from_kind": null,
+      "from_name": null,
+      "level": 5,
+      "received": null,
+      "ref": "Schedule/Events Archive.md",
+      "type": "migration"
+     },
+     "text": "Sample note."
+    }
+   ],
+   "id": "baf7cc74e6e1",
+   "kind": "exam",
+   "module": "CS1001A",
+   "moved_to": null,
+   "obligation": "required",
+   "source": {
+    "from_kind": null,
+    "from_name": null,
+    "level": 5,
+    "received": null,
+    "ref": "Schedule/Events Archive.md",
+    "type": "migration"
+   },
+   "start": "10:00",
+   "status": "active",
+   "title": "CS1001A midterm",
+   "unknowns": [],
+   "updated": "2026-12-04T22:48:20+08:00",
+   "venue": "Sample venue"
+  },
+  "b447797880a2": {
+   "created": "2026-12-04T22:48:20+08:00",
+   "date": "2026-10-13",
+   "end": "09:30",
+   "facts": [
+    {
+     "added": "2026-12-04T22:48:20+08:00",
+     "fact_id": "eb6843404f9f",
+     "retracted": null,
+     "source": {
+      "from_kind": null,
+      "from_name": null,
+      "level": 5,
+      "received": null,
+      "ref": "Schedule/Events Archive.md",
+      "type": "migration"
+     },
+     "text": "Sample note."
+    }
+   ],
+   "id": "b447797880a2",
+   "kind": "exam",
+   "module": "BA1001",
+   "moved_to": null,
+   "obligation": "required",
+   "source": {
+    "from_kind": null,
+    "from_name": null,
+    "level": 5,
+    "received": null,
+    "ref": "Schedule/Events Archive.md",
+    "type": "migration"
+   },
+   "start": "08:30",
+   "status": "active",
+   "title": "BA1001 midterm (online assessment)",
+   "unknowns": [],
+   "updated": "2026-12-04T22:48:20+08:00",
+   "venue": "Sample venue"
+  }
+ },
+ "op_count": null
+}

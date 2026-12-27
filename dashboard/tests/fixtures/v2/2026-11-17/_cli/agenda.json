@@ -1,0 +1,2134 @@
+[
+ {
+  "date": "2026-11-03",
+  "period": "Instructional",
+  "week": 12,
+  "entries": [
+   {
+    "id": "a2e63edac35a",
+    "kind": "class",
+    "module": "BA1001",
+    "title": "BA1001 Lecture",
+    "start": "08:00",
+    "end": "10:00",
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "timetable",
+    "unknowns": [
+     "venue"
+    ],
+    "facts_count": 0
+   },
+   {
+    "id": "f9d6f31283fa",
+    "kind": "class",
+    "module": "MA1001",
+    "title": "MA1001 Lecture",
+    "start": "10:00",
+    "end": "12:00",
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "timetable",
+    "unknowns": [
+     "venue"
+    ],
+    "facts_count": 0
+   },
+   {
+    "id": "90146b108eeb",
+    "kind": "class",
+    "module": "CS1001A",
+    "title": "CS1001A Tutorial",
+    "start": "12:00",
+    "end": "13:00",
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "timetable",
+    "unknowns": [
+     "venue"
+    ],
+    "facts_count": 0
+   },
+   {
+    "id": "0cc31626dc0e",
+    "kind": "assessment",
+    "module": "MA1001",
+    "title": "Lesson 20",
+    "start": "12:30",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 3,
+    "source_type": "canvas",
+    "unknowns": [],
+    "facts_count": 0,
+    "submitted": true
+   },
+   {
+    "id": "37fa171a210e",
+    "kind": "class",
+    "module": "GENE1001",
+    "title": "GENE1001 Lecture",
+    "start": "14:00",
+    "end": "16:00",
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "timetable",
+    "unknowns": [
+     "venue"
+    ],
+    "facts_count": 0
+   },
+   {
+    "id": "c205ad63f767",
+    "kind": "deadline",
+    "module": "BA1001",
+    "title": "BA1001 Tutorial 7 grading question deadline",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "8c839ceca71e",
+    "kind": "assessment",
+    "module": "GENE1001",
+    "title": "Sample assessment 971",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-04",
+  "period": "Instructional",
+  "week": 12,
+  "entries": [
+   {
+    "id": "a22600f411d3",
+    "kind": "class",
+    "module": "BA1001",
+    "title": "BA1001 Lab",
+    "start": "08:00",
+    "end": "10:00",
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "timetable",
+    "unknowns": [
+     "venue"
+    ],
+    "facts_count": 0
+   },
+   {
+    "id": "7e1ae2d11936",
+    "kind": "class",
+    "module": "CS1001A",
+    "title": "CS1001A Lecture",
+    "start": "10:00",
+    "end": "12:00",
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "timetable",
+    "unknowns": [
+     "venue"
+    ],
+    "facts_count": 0
+   },
+   {
+    "id": "c917dd5a0ba7",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 279",
+    "start": "21:30",
+    "end": "23:00",
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "c3c29590b72b",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 714",
+    "start": null,
+    "end": null,
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "3b54bc1631a2",
+    "kind": "deadline",
+    "module": null,
+    "title": "Sample deadline 888",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-05",
+  "period": "Instructional",
+  "week": 12,
+  "entries": [
+   {
+    "id": "978f246584fe",
+    "kind": "class",
+    "module": "IT1001",
+    "title": "IT1001 Online",
+    "start": "08:00",
+    "end": "10:00",
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "timetable",
+    "unknowns": [
+     "venue"
+    ],
+    "facts_count": 0
+   },
+   {
+    "id": "f3a51ee00ab1",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 373",
+    "start": "18:30",
+    "end": "20:30",
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-06",
+  "period": "Instructional",
+  "week": 12,
+  "entries": [
+   {
+    "id": "94ac2589a94a",
+    "kind": "class",
+    "module": "MA1001",
+    "title": "MA1001 Lecture",
+    "start": "08:00",
+    "end": "10:00",
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "timetable",
+    "unknowns": [
+     "venue"
+    ],
+    "facts_count": 0
+   },
+   {
+    "id": "96eb8b1e0d15",
+    "kind": "assessment",
+    "module": "MA1001",
+    "title": "Lesson 21",
+    "start": "10:30",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 3,
+    "source_type": "canvas",
+    "unknowns": [],
+    "facts_count": 0,
+    "submitted": true
+   },
+   {
+    "id": "2b63e15e60b6",
+    "kind": "class",
+    "module": "CS1001A",
+    "title": "CS1001A Recitation",
+    "start": "17:00",
+    "end": "18:00",
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "timetable",
+    "unknowns": [
+     "venue"
+    ],
+    "facts_count": 0
+   },
+   {
+    "id": "df75c9e504a6",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 605",
+    "start": null,
+    "end": null,
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 2
+   }
+  ]
+ },
+ {
+  "date": "2026-11-07",
+  "period": null,
+  "week": null,
+  "entries": [
+   {
+    "id": "ef4f97d2aa3d",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 163",
+    "start": "20:00",
+    "end": "21:00",
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-08",
+  "period": null,
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2026-11-09",
+  "period": "Instructional",
+  "week": 13,
+  "entries": [
+   {
+    "id": "46d72c7acb2f",
+    "kind": "deadline",
+    "module": "BA1001",
+    "title": "BA1001 Tutorial 9 (Linear Optimisation) Part 2 submission",
+    "start": "09:00",
+    "end": null,
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "4011e5a6bf95",
+    "kind": "assessment",
+    "module": "BA1001",
+    "title": "Tutorial 9 - Linear Optimisation",
+    "start": "09:00",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 3,
+    "source_type": "canvas",
+    "unknowns": [],
+    "facts_count": 0,
+    "submitted": true
+   },
+   {
+    "id": "cd45554efadb",
+    "kind": "class",
+    "module": "BA1001",
+    "title": "BA1001 Tutorial",
+    "start": "15:00",
+    "end": "16:00",
+    "venue": null,
+    "status": "cancelled",
+    "obligation": "required",
+    "source_level": 4,
+    "source_type": "calendar",
+    "unknowns": [
+     "venue"
+    ],
+    "facts_count": 0
+   },
+   {
+    "id": "0d72d5ddbf92",
+    "kind": "class",
+    "module": "IT1001",
+    "title": "IT1001 Tutorial",
+    "start": "16:00",
+    "end": "18:00",
+    "venue": null,
+    "status": "cancelled",
+    "obligation": "required",
+    "source_level": 4,
+    "source_type": "calendar",
+    "unknowns": [
+     "venue"
+    ],
+    "facts_count": 0
+   },
+   {
+    "id": "02c930830a16",
+    "kind": "event",
+    "module": "BA1001",
+    "title": "Sample event 813",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "cancelled",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "04f6acd3e62d",
+    "kind": "deadline",
+    "module": null,
+    "title": "Sample deadline 470",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "8db5f54b3344",
+    "kind": "deadline",
+    "module": null,
+    "title": "Sample deadline 377",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-10",
+  "period": "Instructional",
+  "week": 13,
+  "entries": [
+   {
+    "id": "bd6af8a091c6",
+    "kind": "class",
+    "module": "BA1001",
+    "title": "BA1001 Lecture",
+    "start": "08:00",
+    "end": "10:00",
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "timetable",
+    "unknowns": [
+     "venue"
+    ],
+    "facts_count": 0
+   },
+   {
+    "id": "b8a40ce6b54d",
+    "kind": "class",
+    "module": "MA1001",
+    "title": "MA1001 Lecture",
+    "start": "10:00",
+    "end": "12:00",
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "timetable",
+    "unknowns": [
+     "venue"
+    ],
+    "facts_count": 0
+   },
+   {
+    "id": "a2689973da39",
+    "kind": "class",
+    "module": "CS1001A",
+    "title": "CS1001A Tutorial",
+    "start": "12:00",
+    "end": "13:00",
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "timetable",
+    "unknowns": [
+     "venue"
+    ],
+    "facts_count": 0
+   },
+   {
+    "id": "3db2cd9af915",
+    "kind": "assessment",
+    "module": "MA1001",
+    "title": "Lesson 22",
+    "start": "12:30",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 3,
+    "source_type": "canvas",
+    "unknowns": [],
+    "facts_count": 0,
+    "submitted": true
+   },
+   {
+    "id": "d064a19a1676",
+    "kind": "class",
+    "module": "GENE1001",
+    "title": "GENE1001 Lecture",
+    "start": "14:00",
+    "end": "16:00",
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "timetable",
+    "unknowns": [
+     "venue"
+    ],
+    "facts_count": 0
+   }
+  ]
+ },
+ {
+  "date": "2026-11-11",
+  "period": "Instructional",
+  "week": 13,
+  "entries": [
+   {
+    "id": "e4e96f56936f",
+    "kind": "class",
+    "module": "BA1001",
+    "title": "BA1001 Lab",
+    "start": "08:00",
+    "end": "10:00",
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "timetable",
+    "unknowns": [
+     "venue"
+    ],
+    "facts_count": 0
+   },
+   {
+    "id": "71bc6ab461c6",
+    "kind": "class",
+    "module": "CS1001A",
+    "title": "CS1001A Lecture",
+    "start": "10:00",
+    "end": "12:00",
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "timetable",
+    "unknowns": [
+     "venue"
+    ],
+    "facts_count": 0
+   },
+   {
+    "id": "17e2692ad3bb",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 814",
+    "start": "10:00",
+    "end": "11:30",
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "8dbe64f0ea98",
+    "kind": "class",
+    "module": "GENE1001",
+    "title": "GENE1001 Tutorial",
+    "start": "12:00",
+    "end": "14:00",
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "timetable",
+    "unknowns": [
+     "venue"
+    ],
+    "facts_count": 0
+   },
+   {
+    "id": "0a6c1136c2ce",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 968",
+    "start": "14:00",
+    "end": "20:00",
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-12",
+  "period": "Instructional",
+  "week": 13,
+  "entries": [
+   {
+    "id": "dc85379b23e3",
+    "kind": "assessment",
+    "module": "IT1001",
+    "title": "Sample assessment 753",
+    "start": "08:30",
+    "end": "09:30",
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "0c7d27300aa4",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 597",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-13",
+  "period": "Instructional",
+  "week": 13,
+  "entries": [
+   {
+    "id": "49deba9e09e0",
+    "kind": "class",
+    "module": "MA1001",
+    "title": "MA1001 Lecture",
+    "start": "08:00",
+    "end": "10:00",
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "timetable",
+    "unknowns": [
+     "venue"
+    ],
+    "facts_count": 0
+   },
+   {
+    "id": "6f490cb314df",
+    "kind": "assessment",
+    "module": "MA1001",
+    "title": "Lesson 23",
+    "start": "10:30",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 3,
+    "source_type": "canvas",
+    "unknowns": [],
+    "facts_count": 0,
+    "submitted": true
+   },
+   {
+    "id": "ce9798530a66",
+    "kind": "class",
+    "module": "CS1001A",
+    "title": "CS1001A Recitation",
+    "start": "17:00",
+    "end": "18:00",
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "timetable",
+    "unknowns": [
+     "venue"
+    ],
+    "facts_count": 0
+   },
+   {
+    "id": "a2cd76f663fb",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 377",
+    "start": "18:30",
+    "end": "20:00",
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "93646506eb97",
+    "kind": "assessment",
+    "module": "IT1001",
+    "title": "Individual Assignment (Report)",
+    "start": "23:59",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 3,
+    "source_type": "canvas",
+    "unknowns": [],
+    "facts_count": 0,
+    "submitted": true
+   },
+   {
+    "id": "a50fd68f9ab7",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 955",
+    "start": null,
+    "end": null,
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "e5a3a73d3612",
+    "kind": "deadline",
+    "module": null,
+    "title": "Sample deadline 387",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-14",
+  "period": "Reading",
+  "week": null,
+  "entries": [
+   {
+    "id": "d0a275bd2dd6",
+    "kind": "assessment",
+    "module": "CS1001A",
+    "title": "CS1001A Mock Practical Exam v2 deadline",
+    "start": "12:00",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "0c0092afeec0",
+    "kind": "exam",
+    "module": "CS1001A",
+    "title": "CS1001A Practical Exam",
+    "start": "14:00",
+    "end": "15:30",
+    "venue": "Hall A, seat 12",
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "1792dfe753eb",
+    "kind": "deadline",
+    "module": "BA1001",
+    "title": "BA1001 Tutorial 8 grading question deadline",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-15",
+  "period": "Reading",
+  "week": null,
+  "entries": [
+   {
+    "id": "e1c7bae5d1af",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 299",
+    "start": "15:45",
+    "end": "16:45",
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "794f7d9a6e93",
+    "kind": "deadline",
+    "module": null,
+    "title": "Sample deadline 555",
+    "start": "23:59",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "21be64c232c1",
+    "kind": "deadline",
+    "module": "GENE1001",
+    "title": "GENE1001/GEN1001 group report due",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-16",
+  "period": "Reading",
+  "week": null,
+  "entries": [
+   {
+    "id": "3aa4542b61df",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 712",
+    "start": "10:00",
+    "end": null,
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "3bf21ba1a9b6",
+    "kind": "assessment",
+    "module": "BA1001",
+    "title": "Sample assessment 146",
+    "start": "13:30",
+    "end": null,
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-17",
+  "period": "Reading",
+  "week": null,
+  "entries": [
+   {
+    "id": "2374eb675eb8",
+    "kind": "deadline",
+    "module": null,
+    "title": "Sample deadline 176",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-18",
+  "period": "Reading",
+  "week": null,
+  "entries": [
+   {
+    "id": "ba7734cafdca",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 135",
+    "start": "11:00",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "e076b4e74d50",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 862",
+    "start": "14:00",
+    "end": "17:00",
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "470f75dbf748",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 291",
+    "start": null,
+    "end": null,
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "period": "Reading",
+  "week": null,
+  "entries": [
+   {
+    "id": "1984adbf29ac",
+    "kind": "assessment",
+    "module": "MA1001",
+    "title": "Sample assessment 332",
+    "start": "14:00",
+    "end": "15:00",
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "28156b852cd0",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 461",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "period": "Reading",
+  "week": null,
+  "entries": [
+   {
+    "id": "53d9ba28eb85",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 865",
+    "start": "11:00",
+    "end": "12:00",
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "596e2428b1fe",
+    "kind": "assessment",
+    "module": "MA1001",
+    "title": "Sample assessment 494",
+    "start": "14:00",
+    "end": "15:00",
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "da95cce98ea6",
+    "kind": "assessment",
+    "module": "MA1001",
+    "title": "Sample assessment 257",
+    "start": "23:59",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "64044de4d75b",
+    "kind": "assessment",
+    "module": "MA1001",
+    "title": "Sample assessment 504",
+    "start": "23:59",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "5084bc7a96aa",
+    "kind": "deadline",
+    "module": "BA1001",
+    "title": "BA1001 Tutorial 9 grading query deadline",
+    "start": null,
+    "end": null,
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "f4d38cbc7599",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 675",
+    "start": null,
+    "end": null,
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-21",
+  "period": "Examination",
+  "week": null,
+  "entries": [
+   {
+    "id": "8fe7599cc388",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 939",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-22",
+  "period": "Examination",
+  "week": null,
+  "entries": [
+   {
+    "id": "871c6b410db9",
+    "kind": "assessment",
+    "module": "CS1001A",
+    "title": "Sample assessment 488",
+    "start": "22:00",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "21a49de09d9d",
+    "kind": "deadline",
+    "module": "GENE1001",
+    "title": "Sample deadline 612",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "add9e2f28977",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 505",
+    "start": null,
+    "end": null,
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 2
+   }
+  ]
+ },
+ {
+  "date": "2026-11-23",
+  "period": "Examination",
+  "week": null,
+  "entries": [
+   {
+    "id": "9b8f334fa6f4",
+    "kind": "deadline",
+    "module": null,
+    "title": "Sample deadline 323",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "1b5ded73a284",
+    "kind": "deadline",
+    "module": null,
+    "title": "Sample deadline 805",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-24",
+  "period": "Examination",
+  "week": null,
+  "entries": [
+   {
+    "id": "2e0b04fc90b5",
+    "kind": "exam",
+    "module": "GENE1001",
+    "title": "GENE1001 City Planning final exam",
+    "start": "09:00",
+    "end": "11:00",
+    "venue": "Hall B",
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "9cd76fd2065c",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 651",
+    "start": "11:59",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "6fa86e48e539",
+    "kind": "exam",
+    "module": "MA1001",
+    "title": "MA1001 Linear Algebra final exam",
+    "start": "17:00",
+    "end": "19:00",
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "eb02b6356531",
+    "kind": "assessment",
+    "module": "CS1001A",
+    "title": "Sample assessment 862",
+    "start": "23:59",
+    "end": null,
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "4fffde0a18c3",
+    "kind": "event",
+    "module": "BA1001",
+    "title": "Sample event 779",
+    "start": null,
+    "end": null,
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "period": "Examination",
+  "week": null,
+  "entries": [
+   {
+    "id": "d71a94957bbd",
+    "kind": "exam",
+    "module": "CS1001A",
+    "title": "CS1001A Programming I final exam",
+    "start": "09:00",
+    "end": "11:00",
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "336e0a6034fb",
+    "kind": "assessment",
+    "module": "BA1001",
+    "title": "Sample assessment 666",
+    "start": "23:59",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-26",
+  "period": "Examination",
+  "week": null,
+  "entries": [
+   {
+    "id": "72bbcdc76e50",
+    "kind": "exam",
+    "module": "BA1001",
+    "title": "BA1001 Data Analysis I final exam",
+    "start": "09:00",
+    "end": "11:30",
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "7401194d6bd6",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 997",
+    "start": null,
+    "end": null,
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-27",
+  "period": "Examination",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2026-11-28",
+  "period": "Examination",
+  "week": null,
+  "entries": [
+   {
+    "id": "fe0ecbf008a8",
+    "kind": "exam",
+    "module": "IT1001",
+    "title": "IT1001 Technology Ethics final exam",
+    "start": "13:00",
+    "end": "15:00",
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "required",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "e6a29aedca11",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 642",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-29",
+  "period": "Examination",
+  "week": null,
+  "entries": [
+   {
+    "id": "2a3b66d67755",
+    "kind": "deadline",
+    "module": null,
+    "title": "Sample deadline 111",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "0e544db6539f",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 168",
+    "start": null,
+    "end": null,
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "period": "Examination",
+  "week": null,
+  "entries": [
+   {
+    "id": "54c2cbc36bb0",
+    "kind": "deadline",
+    "module": null,
+    "title": "Sample deadline 198",
+    "start": "23:59",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "b668519b6b11",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 896",
+    "start": null,
+    "end": null,
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "35f574ecd551",
+    "kind": "deadline",
+    "module": null,
+    "title": "Sample deadline 413",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "ab66799ac7bf",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 778",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "period": "Examination",
+  "week": null,
+  "entries": [
+   {
+    "id": "0e9bc9e19621",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 239",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "period": "Examination",
+  "week": null,
+  "entries": [
+   {
+    "id": "603c430e9115",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 436",
+    "start": "09:00",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "846892866ed4",
+    "kind": "admin",
+    "module": null,
+    "title": "Sample admin 696",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "period": "Examination",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2026-12-04",
+  "period": "Examination",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2026-12-05",
+  "period": "Examination",
+  "week": null,
+  "entries": [
+   {
+    "id": "b098329d4ffa",
+    "kind": "deadline",
+    "module": null,
+    "title": "Sample deadline 308",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "period": "Vacation",
+  "week": null,
+  "entries": [
+   {
+    "id": "3e93b06bee3b",
+    "kind": "assessment",
+    "module": "BA1001",
+    "title": "Revision PYP",
+    "start": "08:00",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "required",
+    "source_level": 3,
+    "source_type": "canvas",
+    "unknowns": [],
+    "facts_count": 0,
+    "submitted": false
+   }
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "period": "Vacation",
+  "week": null,
+  "entries": [
+   {
+    "id": "7d2fb461d916",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 647",
+    "start": "11:00",
+    "end": "12:00",
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2026-12-09",
+  "period": "Vacation",
+  "week": null,
+  "entries": [
+   {
+    "id": "704cac32f2a9",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 948",
+    "start": "15:00",
+    "end": "16:00",
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 4,
+    "source_type": "email",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2026-12-11",
+  "period": "Vacation",
+  "week": null,
+  "entries": [
+   {
+    "id": "714be0efad76",
+    "kind": "deadline",
+    "module": null,
+    "title": "Sample deadline 303",
+    "start": "23:59",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "d74b061e01c1",
+    "kind": "deadline",
+    "module": null,
+    "title": "Sample deadline 315",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2026-12-13",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2026-12-14",
+  "period": "Vacation",
+  "week": null,
+  "entries": [
+   {
+    "id": "0a9bd03adc36",
+    "kind": "deadline",
+    "module": null,
+    "title": "Sample deadline 115",
+    "start": "23:59",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2026-12-16",
+  "period": "Vacation",
+  "week": null,
+  "entries": [
+   {
+    "id": "ccba79f65775",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 310",
+    "start": "00:00",
+    "end": null,
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 7,
+    "source_type": "email",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2026-12-18",
+  "period": "Vacation",
+  "week": null,
+  "entries": [
+   {
+    "id": "c9a764e37780",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 423",
+    "start": "00:00",
+    "end": null,
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 7,
+    "source_type": "email",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2026-12-20",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2026-12-21",
+  "period": "Vacation",
+  "week": null,
+  "entries": [
+   {
+    "id": "ef146c9a7ad3",
+    "kind": "deadline",
+    "module": null,
+    "title": "Sample deadline 104",
+    "start": null,
+    "end": null,
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 4,
+    "source_type": "email",
+    "unknowns": [
+     "start"
+    ],
+    "facts_count": 3
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2026-12-23",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2026-12-24",
+  "period": "Vacation",
+  "week": null,
+  "entries": [
+   {
+    "id": "7c04ade93ba1",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 348",
+    "start": "17:00",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2026-12-26",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2026-12-27",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2026-12-28",
+  "period": "Vacation",
+  "week": null,
+  "entries": [
+   {
+    "id": "09d752b2edba",
+    "kind": "deadline",
+    "module": null,
+    "title": "Sample deadline 819",
+    "start": null,
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2026-12-30",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2026-12-31",
+  "period": "Vacation",
+  "week": null,
+  "entries": [
+   {
+    "id": "2ab3b11e563c",
+    "kind": "deadline",
+    "module": null,
+    "title": "Sample deadline 231",
+    "start": "23:59",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   },
+   {
+    "id": "460f68824277",
+    "kind": "deadline",
+    "module": null,
+    "title": "Sample deadline 935",
+    "start": "23:59",
+    "end": null,
+    "venue": null,
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 5,
+    "source_type": "migration",
+    "unknowns": [],
+    "facts_count": 1
+   }
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2027-01-02",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2027-01-03",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2027-01-04",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2027-01-05",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2027-01-06",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2027-01-07",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2027-01-08",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2027-01-09",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2027-01-10",
+  "period": "Vacation",
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2027-01-11",
+  "period": null,
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2027-01-12",
+  "period": null,
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2027-01-13",
+  "period": null,
+  "week": null,
+  "entries": [
+   {
+    "id": "e4d81d64427f",
+    "kind": "event",
+    "module": null,
+    "title": "Sample event 184",
+    "start": null,
+    "end": null,
+    "venue": "Sample venue",
+    "status": "active",
+    "obligation": "optional",
+    "source_level": 4,
+    "source_type": "email",
+    "unknowns": [
+     "start"
+    ],
+    "facts_count": 2
+   }
+  ]
+ },
+ {
+  "date": "2027-01-14",
+  "period": null,
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2027-01-15",
+  "period": null,
+  "week": null,
+  "entries": []
+ },
+ {
+  "date": "2027-01-16",
+  "period": null,
+  "week": null,
+  "entries": []
+ }
+]

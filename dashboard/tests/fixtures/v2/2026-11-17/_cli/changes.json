@@ -1,0 +1,15 @@
+{
+ "applied": [
+  {
+   "op_id": "9730765ee090",
+   "ts": "2026-11-16T18:30:00+08:00",
+   "type": "update",
+   "item_id": "03fcf8f8f96c",
+   "actor": "secretary",
+   "summary": "BA1001 final: venue added",
+   "source": "BA1001 module email, 16 Nov"
+  }
+ ],
+ "held": [],
+ "undone": []
+}

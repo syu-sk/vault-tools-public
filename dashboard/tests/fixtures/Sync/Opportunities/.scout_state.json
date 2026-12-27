@@ -1,0 +1,46 @@
+{
+  "sources": {
+    "gmail_alerts": {
+      "last_attempt": "2026-09-14T21:40:12+08:00",
+      "last_success": "2026-09-14T21:40:12+08:00"
+    },
+    "mycareersfuture": {
+      "last_attempt": "2026-09-19T17:17:41+08:00",
+      "last_success": "2026-09-19T17:17:41+08:00",
+      "consecutive_failures": 0
+    },
+    "linkedin_alerts": {
+      "last_attempt": "2026-09-19T21:54:14+08:00",
+      "last_success": "2026-09-19T21:54:14+08:00",
+      "consecutive_failures": 0
+    },
+    "jobstreet_alerts": {
+      "last_attempt": "2026-09-19T21:54:14+08:00",
+      "last_success": "2026-09-19T21:54:14+08:00",
+      "consecutive_failures": 0
+    },
+    "tg_channels": {
+      "last_attempt": "2026-09-19T21:54:14+08:00",
+      "last_success": "2026-09-19T21:54:14+08:00",
+      "consecutive_failures": 0
+    },
+    "govtech_careersgov": {
+      "last_attempt": "2026-09-19T10:14:47+08:00",
+      "last_success": "2026-09-18T14:00:06+08:00",
+      "consecutive_failures": 1,
+      "last_error": "RuntimeError: Network error calling https://boards-api.greenhouse.io/v1/boards/govtech/jobs?content=true: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known> (attempt 3/3)"
+    }
+  },
+  "llm_budget": {
+    "date": "2026-09-19",
+    "calls_today": 2
+  },
+  "digest": {
+    "pending_ids": [],
+    "notified_ids": ["c03e6a17e58957b7", "62fb765fbeee2eea"],
+    "pushes": {"date": "2026-09-16", "count": 1},
+    "watchlist_roundup": {"last_date": null}
+  },
+  "health_flag": null,
+  "last_run_completed": "2026-09-19T21:54:14+08:00"
+}

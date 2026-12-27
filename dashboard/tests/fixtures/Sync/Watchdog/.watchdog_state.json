@@ -1,0 +1,28 @@
+{
+  "last_heartbeat": "2026-09-15T02:03:20.546598+00:00",
+  "last_run": "2026-09-19T13:57:46.783858+00:00",
+  "monitors": {
+    "canvas_sync": {
+      "alerted_at": "2026-09-08T03:22:44.790567+00:00",
+      "awake_minutes": 0.0,
+      "error_streak": 0,
+      "last_check": "2026-09-19T13:57:46.783858+00:00",
+      "last_run_seen": "2026-09-19T13:57:46.783858+00:00",
+      "last_seen_sync_ts": "2026-09-19 13:55 UTC",
+      "reason": "",
+      "recovered_at": "2026-09-08T03:51:34.255842+00:00",
+      "status": "ok"
+    },
+    "scout": {
+      "alerted_at": "2026-09-17T12:45:56.163740+00:00",
+      "awake_minutes": 0.0,
+      "last_check": "2026-09-19T13:57:46.783858+00:00",
+      "last_run_seen": "2026-09-19T13:57:46.783858+00:00",
+      "last_seen_sync_ts": "2026-09-19T21:54:14+08:00",
+      "reason": "",
+      "recovered_at": "2026-09-18T06:06:05.659115+00:00",
+      "status": "ok"
+    }
+  },
+  "schema_version": 1
+}

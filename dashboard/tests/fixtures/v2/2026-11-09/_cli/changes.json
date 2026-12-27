@@ -1,0 +1,15 @@
+{
+ "applied": [
+  {
+   "op_id": "c7df0b586285",
+   "ts": "2026-11-08T21:14:03+08:00",
+   "type": "set_status",
+   "item_id": "90f0683f8409",
+   "actor": "secretary",
+   "summary": "BA1001 Tutorial (2026-11-09) cancelled: Cancelled for Deepavali",
+   "source": "BA1001 module email, 6 Nov"
+  }
+ ],
+ "held": [],
+ "undone": []
+}
